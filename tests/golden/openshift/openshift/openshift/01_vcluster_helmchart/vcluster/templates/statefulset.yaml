@@ -21,7 +21,7 @@ spec:
   template:
     metadata:
       annotations:
-        vClusterConfigHash: 78271d793178c7475018160d2c1f521bbc8765b9b346b9feb85e60b572d86cb4
+        vClusterConfigHash: bf3610019b70133f3f2831d8695b6bec902e96ac58a5add6e2ca0a594d47a5e6
       labels:
         app: vcluster
         release: openshift
@@ -48,7 +48,7 @@ spec:
               valueFrom:
                 fieldRef:
                   fieldPath: status.hostIP
-          image: ghcr.io/loft-sh/vcluster-oss:0.29.1
+          image: ghcr.io/loft-sh/vcluster-oss:0.38.1
           imagePullPolicy: null
           livenessProbe:
             failureThreshold: 60
